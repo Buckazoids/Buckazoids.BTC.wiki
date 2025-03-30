@@ -56,3 +56,5 @@ Some coins pump on hype. Buckazoids pump on prophecy.
 THE GREATEST MEME COIN OF ALL TIME
 
 The same "₿" logo. Longer history. To provide more people with a second chance to buy Bitcoin at a low price.
+
+https://x.com/Buckazoids_BTC
