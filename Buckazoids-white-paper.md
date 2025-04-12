@@ -44,17 +44,3 @@ It’s not just a nostalgic callback-it’s a genuine cultural artifact minted o
 
 A piece of visual memetic history
 A speculative digital currency before digital currencies were real
-A rediscovered origin story, hidden in plain sight for decades
-Why It Matters
-
-Memecoins are driven by narrative, community, and symbolism. Buckazoids delivers on all three-with receipts from 1989.
-
-This isn't a meme someone made last week. This is a forgotten fragment of gaming history that predicted the future and waited 35 years to be understood.
-
-Some coins pump on hype. Buckazoids pump on prophecy.
-
-THE GREATEST MEME COIN OF ALL TIME
-
-The same "₿" logo. Longer history. To provide more people with a second chance to buy Bitcoin at a low price.
-
-https://x.com/Buckazoids_BTC
